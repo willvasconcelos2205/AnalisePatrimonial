@@ -1,0 +1,11 @@
+# Processamento de dados e interface
+pandas==2.2.1
+streamlit==1.32.0
+numpy==1.26.4
+
+# Leitura e geração de planilhas Excel
+openpyxl==3.1.2
+XlsxWriter==3.2.0
+
+# Geração de relatórios PDF
+reportlab==4.1.0
